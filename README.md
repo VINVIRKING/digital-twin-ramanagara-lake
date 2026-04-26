@@ -19,13 +19,13 @@ for the first time at undergraduate level.
 
 ## 🔬 All EVS Topics Applied
 
-| Module | Technique | Result |
+| Topic | Technique | Result |
 |--------|-----------|--------|
-| M1 — Ecosystem | Lotka-Volterra Fish-Bird ODE | Fish at 3% baseline by Day 30 |
-| M2 — Biodiversity | Shannon-Wiener H' Index | H' = 1.253 — DEGRADED |
-| M3 — Natural Resources | Freshwater viability model | DO declining — at risk |
-| M4 — Pollution | Coupled BOD-DO Lake Model | BOD = 7.5 mg/L (2.5× CPCB limit) |
-| M5 — EVS Framework | Python alert dashboard | Fish kill alert at Day 14 ⚠️ |
+| Ecosystem | Lotka-Volterra Fish-Bird ODE | Fish at 3% baseline by Day 30 |
+| Biodiversity | Shannon-Wiener H' Index | H' = 1.253 — DEGRADED |
+| Natural Resources | Freshwater viability model | DO declining — at risk |
+| Pollution | Coupled BOD-DO Lake Model | BOD = 7.5 mg/L (2.5× CPCB limit) |
+| EVS Framework | Python alert dashboard | Fish kill alert at Day 14 ⚠️ |
 
 ---
 
