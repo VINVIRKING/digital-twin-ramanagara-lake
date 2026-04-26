@@ -17,7 +17,7 @@ for the first time at undergraduate level.
 
 ---
 
-## 🔬 All 5 EVS Modules Applied
+## 🔬 All EVS Topics Applied
 
 | Module | Technique | Result |
 |--------|-----------|--------|
